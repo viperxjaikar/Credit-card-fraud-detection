@@ -83,16 +83,6 @@ streamlit run app.py
 
 (Random Forest outperformed Logistic Regression)
 
----
-
-## ⚠️ Limitations
-
-- Model trained on static dataset  
-- No real-time streaming data  
-- Limited feature set  
-- Not production-ready (no API/backend layer)  
-
----
 
 ## 💡 Future Improvements
 
